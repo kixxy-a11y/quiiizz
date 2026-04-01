@@ -45,14 +45,3 @@ while True:
 
     else:
         print("Invalid Option enter 1 to 5.")
-
-
-
-        
-            
-            
-        
-
-
-            
-        

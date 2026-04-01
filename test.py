@@ -16,7 +16,7 @@ while True:
     elif opt == 2:
         
         for i, todo in enumerate(todos, start=1):
-            print(i, todo["task"], "(Done)" if todo["Done"] else "")
+            print(i, todo["Task"], todo["Description"],"(Done)" if todo["Done"] else "")
  
         done = int(input("Enter the number to mark as done: "))
 
